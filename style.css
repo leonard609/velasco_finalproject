@@ -1,0 +1,87 @@
+   body {
+       text-align: center;
+       background-image: url(22.jpg);
+       background-repeat: no-repeat;
+       background-attachment: fixed;
+       background-size: 100% 100%;
+       display: block;
+       color: white;
+
+   }
+
+   img {
+       border-radius: 30%;
+       box-shadow: #000000 10px 0px 20px;
+       width: 500px;
+       height: 300px;
+
+   }
+
+   .navbar {
+       width: 100%;
+       display: flex;
+       justify-content: center;
+       margin-top: 32px;
+
+   }
+
+   ul {
+       list-style-type: none;
+       margin: 0;
+       padding: 0;
+       display: flex;
+       border-radius: 16px;
+   }
+
+   li {
+       margin: 0 12px;
+   }
+
+   li a {
+       display: block;
+       color: #fff;
+       background: linear-gradient(90deg, #1e90ff 0%, #00c6ff 100%);
+       text-align: center;
+       padding: 16px 36px;
+       text-decoration: none;
+       border-radius: 10px;
+       font-size: 20px;
+       font-weight: 600;
+       box-shadow: 0 2px 8px rgba(30, 144, 255, 0.3);
+       transition: background 0.3s, transform 0.2s, box-shadow 0.2s;
+       border: none;
+       outline: none;
+
+   }
+
+   li a:hover,
+   li a:focus {
+       background: linear-gradient(90deg, #00c6ff 0%, #1e90ff 100%);
+       transform: translateY(-4px) scale(1.07);
+       box-shadow: 0 6px 24px rgba(30, 144, 255, 0.4);
+
+   }
+
+   .proj {
+       display: flex;
+       flex-wrap: wrap;
+       justify-content: space-between;
+       margin: 60px;
+
+   }
+
+   .project {
+       display: flex;
+       flex-wrap: wrap;
+       justify-content: space-between;
+       margin: 60px;
+
+   }
+
+   .projects {
+       display: flex;
+       flex-wrap: wrap;
+       justify-content: space-between;
+       margin: 60px;
+
+   }
